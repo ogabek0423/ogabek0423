@@ -17,6 +17,18 @@ Currently focused on improving my backend development and system design skills.
 
 ---
 
+## 📌 Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [PyAnalyzer](https://github.com/ogabek0423/PyAnalyzer) | Finds syntax errors and security issues in Python code | FastAPI, React |
+| [AI Audio Enhancer](https://github.com/ogabek0423/aiaudiobackend) | Removes noise from audio recordings ([frontend](https://github.com/ogabek0423/aiaudiofrontend)) | FastAPI, DeepFilterNet, React |
+| [AI Vision Pro](https://github.com/ogabek0423/Zdmi) | Detects objects in images, video and live camera | Streamlit, YOLOv8 |
+| [Face recognition](https://github.com/ogabek0423/faceid) | Desktop app that registers and recognises faces | PyQt5, OpenCV, dlib |
+| [BilimSinov](https://github.com/ogabek0423/PCPD) | 743 quiz questions on Python, PostgreSQL and Django | JavaScript |
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Languages
