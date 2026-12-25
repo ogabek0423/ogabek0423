@@ -15,7 +15,6 @@ I build AI-powered applications and the Python backends behind them: computer vi
 * 🎓 **Tashkent University of Information Technologies (TUIT)**
 * 🐍 Working mainly with **Python**
 * ⚙️ Building **APIs, automation tools and backend systems**
-* 🌱 Currently learning **Telegram Bot Development**
 * 🗄️ Working with **databases and backend architecture**
 * ⚽ Fun fact: I like **football and coding**
 
