@@ -1,15 +1,19 @@
 # 👋 Hi, I'm Ogabek Obidov
 
-💻 **Python Backend Developer**
+🤖 **Artificial Intelligence Engineer at [Datagaze LLC](https://datagaze.uz)** · 📍 Tashkent, Uzbekistan
 
-I enjoy building backend systems, APIs and automation tools.
-Currently focused on improving my backend development and system design skills.
+I build AI-powered applications and the Python backends behind them: computer vision, audio processing and APIs.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/ogabek-obidov-8413583b6)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/O_Ogabek0423)
 
 ---
 
 ## 🚀 About Me
 
-* 🐍 Backend developer working mainly with **Python**
+* 🤖 AI Engineer at **Datagaze LLC**
+* 🎓 **Tashkent University of Information Technologies (TUIT)**
+* 🐍 Working mainly with **Python**
 * ⚙️ Building **APIs, automation tools and backend systems**
 * 🌱 Currently learning **Telegram Bot Development**
 * 🗄️ Working with **databases and backend architecture**
@@ -36,11 +40,16 @@ Currently focused on improving my backend development and system design skills.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
 
-
 ### Backend
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
+
+### AI & Computer Vision
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### Databases
 
@@ -67,7 +76,8 @@ Currently focused on improving my backend development and system design skills.
 
 ## 📫 Contact Me
 
-* Telegram: https://t.me/O_Ogabek0423
+* LinkedIn: [ogabek-obidov](https://www.linkedin.com/in/ogabek-obidov-8413583b6)
+* Telegram: [@O_Ogabek0423](https://t.me/O_Ogabek0423)
 
 ---
 
